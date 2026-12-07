@@ -1,14 +1,249 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Overview</title>
-  </head>
-  <body>
-    <main>
-        <h1>Zebra Project Overview</h1>  
-    </main>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --brand:#1F69FF;
+      --text: #0C0D0E;
+      --card:#E0F0FF;
+      --line: #CED2DB;
+      --display: "IBM Plex Sans", sans-serif;
+      --gutter: clamp(16px, 6vw, 128px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    body, h1, h2, h3, h4, p{
+      font-family: "IBM Plex Sans", sans-serif;
+    }
+
+    h1{
+      color: var(--brand);
+      font-optical-sizing: auto;
+      font-weight: 300;
+      font-size: 52px;
+      line-height: 60px;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+      padding: 50px var(--gutter) 0;
+    }
+
+    h2{
+      color: var(--text);
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 44px;
+      line-height: 52px;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+    }
+
+    h3{
+      color: var(--text);
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 28px;
+      line-height: 32px;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+    }
+
+    .overview h3{
+      margin-left: 4rem;
+    }
+
+    p{
+      color: var(--text);
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 20px;
+      line-height: 24px;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+    }
+
+    a{
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 20px;
+      line-height: 24px;
+      font-style: normal;
+      font-variation-settings: "wdth" 100;
+    }
+
+    section {
+      padding: clamp(56px, 8vh, 96px) var(--gutter);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(24px, 3vw, 40px);
+    }
+
+    /* cards row */
+    .row4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 1100px) {
+      .row4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .row4 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .member {
+      background-color: var(--card);
+      border: 1px solid var(--line);
+      border-color: var(--line);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: clamp(24px, 3vw, 40px) 16px;
+    }
+
+    .member img {
+      width: min(100%, 180px);
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 50%;
+      border:3px solid;
+      border-color: var(--brand);
+    }
+
+    .member h3 {
+      text-align: center;
+      margin-top: 8px;
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 28px;
+      line-height: 32px;
+    }
+
+    .member p {
+      color: var(--text);
+      font-optical-sizing: auto;
+      font-weight: normal;
+      font-size: 20px;
+      line-height: 24px;
+    }
+
+    @media (max-width: 640px) {
+      .row4.team {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .member {
+        gap: 8px;
+        padding: 16px 8px;
+      }
+
+      .member h3 {
+        font-size: 20px;
+      }
+
+      .member p {
+        font-size: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Project Overview</h1>
+
+    <section>
+      <h2>Meet the Team</h2>
+      <div class="row4 team">
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/mallika.jpg" alt="Mallika Pallipuram">
+            <h3>Mallika Pallipuram</h3>
+            <a href="https://www.linkedin.com/in/mallika-pallipuram/" target="_blank">LinkedIn</a>
+            <a href="https://m4ll1ka.github.io/" target="_blank">Portfolio</a>
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/veronica.jpg" alt="Veronica Beifus">
+            <h3>Veronica Beifus</h3>
+            <a href="https://www.linkedin.com/in/veronica-beifus/" target="_blank">LinkedIn</a>
+            <a href=" " target="_blank">Portfolio</a>
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/sean.jpg" alt="Sean Pletz">
+            <h3>Sean Pletz</h3>
+            <a href="https://www.linkedin.com/in/sean-pletz/" target="_blank">LinkedIn</a>
+            <a href=" " target="_blank">Portfolio</a>
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/kayley.jpg" alt="Kayley Hung">
+            <h3>Kayley Hung</h3>
+            <a href="https://www.linkedin.com/in/kayley-hung/" target="_blank">LinkedIn</a>
+            <a href="https://kayleyhung.wixsite.com/portfolio" target="_blank">Portfolio</a> 
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/varuna.jpg" alt="Varuna Bandargal">
+            <h3>Varuna Bandargal</h3>
+            <a href="https://www.linkedin.com/in/varuna-bandargal/" target="_blank">LinkedIn</a>
+            <a href=" " target="_blank">Portfolio</a>  
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/sunny.jpg" alt="Sunny Qiao">
+            <h3>Sunny Qiao</h3>
+            <a href="https://www.linkedin.com/in/sunny-qiao-091a25284/" target="_blank">LinkedIn</a>
+            <a href="https://sunnyyqiao.github.io/portfolio/" target="_blank">Portfolio</a>            
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/naina.jpg" alt="Naina Badlani">
+            <h3>Naina Badlani</h3>
+            <a href="https://www.linkedin.com/in/naina-badlani/" target="_blank">LinkedIn</a>
+            <a href="https://silver-road-136156.framer.app/" target="_blank">Portfolio</a>
+          </div>
+          <div class="member">
+            <img src="https://m4ll1ka.github.io/docs/assets/images/zebra/mubeen.jpg" alt="Mubeen Bankur">
+            <h3>Mubeen Bankur</h3>
+            <a href="https://www.linkedin.com/in/mubeen-bankur/" target="_blank">LinkedIn</a>
+            <a href="https://myportfolio-lilac.vercel.app/" target="_blank">Portfolio</a>
+          </div>
+      </div>
+    </section>
+
+    <section class="overview">
+      <h2>Project Overview</h2>
+      <h3>Problem Statement</h3>
+      <p> </p>
+      <h3>Process</h3>
+      <p> </p>
+      <h3>Final Deliverable</h3>
+      <p> </p>      
+    </section>
+    <h2> </h2>
+  </main>
+</body>
+
 </html>
